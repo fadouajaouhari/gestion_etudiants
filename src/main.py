@@ -3,6 +3,17 @@ def calculer_moyenne(notes):
         raise ValueError("La liste des notes est vide")
     return sum(notes) / len(notes)
 
+def determiner_mention(moyenne):
+    if moyenne >= 16:
+        return "Très bien"
+    elif moyenne >= 14:
+        return "Bien"
+    elif moyenne >= 12:
+        return "Assez bien"
+    elif moyenne >= 10:
+        return "Passable"
+    else:
+        return "Insuffisant"
 
 def afficher_resultat(nom, notes):
     moyenne = calculer_moyenne(notes)
